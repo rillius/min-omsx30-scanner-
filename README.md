@@ -1,0 +1,1 @@
+# min-omsx30-scanner-
